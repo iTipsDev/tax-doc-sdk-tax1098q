@@ -1,0 +1,62 @@
+{
+  "taxYear" : 2026,
+  "accountId" : "97-546-9876",
+  "taxFormId" : "4731491",
+  "taxFormDate" : "2026-12-31",
+  "issuer" : {
+    "tin" : "00-0992554",
+    "partyType" : "BUSINESS",
+    "businessName" : {
+      "name1" : "Gleason-Kuhn"
+    },
+    "address" : {
+      "line1" : "29128 Paucek Manor",
+      "city" : "Tiffanyfurt",
+      "region" : "IA",
+      "postalCode" : "06587",
+      "unitType" : "Apt",
+      "unitNumber" : "362"
+    },
+    "phone" : {
+      "number" : "555-867-5309"
+    },
+    "email" : "shaun.gorczany@gmail.com"
+  },
+  "recipient" : {
+    "tin" : "000-78-6843",
+    "partyType" : "INDIVIDUAL",
+    "individualName" : {
+      "first" : "Olimpia",
+      "middle" : "Corrie",
+      "last" : "Fadel"
+    },
+    "businessName" : {
+      "name1" : "Collins, Murray and Botsford"
+    },
+    "address" : {
+      "line1" : "426 Wilfredo Expressway",
+      "city" : "East Rosemary",
+      "region" : "WI",
+      "postalCode" : "15486",
+      "unitType" : "Apt",
+      "unitNumber" : "986"
+    },
+    "email" : "luanne.crooks@yahoo.com"
+  },
+  "attributes" : [ ],
+  "links" : [ ],
+  "accountNumber" : "905-63093-2",
+  "planNumber" : "1366537",
+  "planName" : "Golden Years Plan",
+  "planSponsorId" : "89-218216",
+  "annuityAmount" : 200,
+  "startDate" : "2026-05-09",
+  "canBeAccelerated" : true,
+  "totalPremiums" : 300,
+  "fairMarketValue" : 400,
+  "premiums" : [ {
+    "date" : "2026-08-04",
+    "description" : "CA SDI",
+    "amount" : 500
+  } ]
+}

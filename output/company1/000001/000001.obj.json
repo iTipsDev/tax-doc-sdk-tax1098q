@@ -1,0 +1,62 @@
+{
+  "taxYear" : 2026,
+  "accountId" : "01-429-2997",
+  "taxFormId" : "3419093",
+  "taxFormDate" : "2026-12-31",
+  "issuer" : {
+    "tin" : "00-0992554",
+    "partyType" : "BUSINESS",
+    "businessName" : {
+      "name1" : "Gleason-Kuhn"
+    },
+    "address" : {
+      "line1" : "29128 Paucek Manor",
+      "city" : "Tiffanyfurt",
+      "region" : "IA",
+      "postalCode" : "06587",
+      "unitType" : "Apt",
+      "unitNumber" : "362"
+    },
+    "phone" : {
+      "number" : "555-867-5309"
+    },
+    "email" : "shaun.gorczany@gmail.com"
+  },
+  "recipient" : {
+    "tin" : "000-03-8226",
+    "partyType" : "INDIVIDUAL",
+    "individualName" : {
+      "first" : "Guy",
+      "middle" : "Noel",
+      "last" : "Kiehn"
+    },
+    "businessName" : {
+      "name1" : "Howe-Gerlach"
+    },
+    "address" : {
+      "line1" : "2252 Odis View",
+      "city" : "Geraldport",
+      "region" : "WA",
+      "postalCode" : "18148",
+      "unitType" : "Apt",
+      "unitNumber" : "971"
+    },
+    "email" : "millard.labadie@gmail.com"
+  },
+  "attributes" : [ ],
+  "links" : [ ],
+  "accountNumber" : "065-45719-3",
+  "planNumber" : "3520829",
+  "planName" : "Golden Years Plan",
+  "planSponsorId" : "95-818490",
+  "annuityAmount" : 200,
+  "startDate" : "2026-09-28",
+  "canBeAccelerated" : true,
+  "totalPremiums" : 300,
+  "fairMarketValue" : 400,
+  "premiums" : [ {
+    "date" : "2026-03-27",
+    "description" : "CA SDI",
+    "amount" : 500
+  } ]
+}

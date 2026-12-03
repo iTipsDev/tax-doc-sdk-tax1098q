@@ -1,0 +1,62 @@
+{
+  "taxYear" : 2026,
+  "accountId" : "58-986-2856",
+  "taxFormId" : "4388615",
+  "taxFormDate" : "2026-12-31",
+  "issuer" : {
+    "tin" : "00-0992554",
+    "partyType" : "BUSINESS",
+    "businessName" : {
+      "name1" : "Gleason-Kuhn"
+    },
+    "address" : {
+      "line1" : "29128 Paucek Manor",
+      "city" : "Tiffanyfurt",
+      "region" : "IA",
+      "postalCode" : "06587",
+      "unitType" : "Apt",
+      "unitNumber" : "362"
+    },
+    "phone" : {
+      "number" : "555-867-5309"
+    },
+    "email" : "shaun.gorczany@gmail.com"
+  },
+  "recipient" : {
+    "tin" : "000-20-5234",
+    "partyType" : "INDIVIDUAL",
+    "individualName" : {
+      "first" : "Hiram",
+      "middle" : "Elena",
+      "last" : "Windler"
+    },
+    "businessName" : {
+      "name1" : "Bahringer-Kling"
+    },
+    "address" : {
+      "line1" : "4666 Sharla Rest",
+      "city" : "Lakinmouth",
+      "region" : "WY",
+      "postalCode" : "34735",
+      "unitType" : "Apt",
+      "unitNumber" : "933"
+    },
+    "email" : "noe.huels@gmail.com"
+  },
+  "attributes" : [ ],
+  "links" : [ ],
+  "accountNumber" : "719-02190-0",
+  "planNumber" : "7587191",
+  "planName" : "Golden Years Plan",
+  "planSponsorId" : "81-660796",
+  "annuityAmount" : 200,
+  "startDate" : "2026-10-02",
+  "canBeAccelerated" : true,
+  "totalPremiums" : 300,
+  "fairMarketValue" : 400,
+  "premiums" : [ {
+    "date" : "2026-08-01",
+    "description" : "CA SDI",
+    "amount" : 500
+  } ]
+}
